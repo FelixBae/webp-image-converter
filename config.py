@@ -1,0 +1,2 @@
+SUPPORTED_EXT = "*.webp"
+JPEG_QUALITY = 95

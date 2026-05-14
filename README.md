@@ -27,6 +27,20 @@ It takes your `.webp` images and turns them into `.jpg` files PowerPoint actuall
 - Then run `uv sync` in the project folder
 
 ## Usage
-- Copy your image into the `input` folder.
 - Run the python script with `uv run main.py`
-- You will find the converted images in the `output` folder
+
+
+## LICENSING
+
+This project uses the following open-source libraries:
+
+- **PySide6 (Qt for Python)**
+  Licensed under the GNU Lesser General Public License v3 (LGPLv3).
+  Full license text: https://www.gnu.org/licenses/lgpl-3.0.html
+
+- **Pillow (PIL Fork)**
+  Licensed under the Historical Permission Notice and Disclaimer (HPND), also known as the PIL Software License.
+  Full license text: https://github.com/python-pillow/Pillow/blob/main/LICENSE
+
+---
+For the full license texts, please refer to the links above or the respective library repositories.
